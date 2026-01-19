@@ -9,6 +9,7 @@ def subtract(a, b):
 def multiply(a, b):
     return a * b
 
+# This function safely handles division and avoids ZeroDivisionError
 
 def safe_divide(a, b):
     if b == 0:
